@@ -1,4 +1,5 @@
 <h1 class="nombre-pagina">Login</h1>
+<h2 class="nombre-pagina">MAURI BARBERSHOP</h2>
 <p class="descripcion-pagina">Inicia sesion con tus datos</p>
 
 

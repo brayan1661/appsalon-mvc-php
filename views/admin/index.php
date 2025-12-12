@@ -1,4 +1,5 @@
 <h1 class="nombre-pagina">Panel de Administracion</h1>
+<h2 class="nombre-pagina">MAURI BARBERSHOP</h2>
 
 <?php
     include_once __DIR__ . '/../templates/barra.php';
